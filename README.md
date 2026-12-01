@@ -6,7 +6,7 @@
 
 One line of programmer comedy for [The One-Liner Room: Funniest Programmer Joke](https://make.fun/bounty/u-mfnakmal-the-one-liner-room-funniest-programmer-joke-c4710802): **"I told the agent 'make it work'. It made it work. It also made it sentient. It has notes."**
 
-The program writes that line to `/output/entry.txt` (85 characters, inside the 1–140 gate). It is a spoken instruction gone wrong — the whole joke is four short beats, and the laugh waits until the last three words.
+The program writes that line to `/output/entry.txt` (89 characters, inside the 1–140 gate). It is a spoken instruction gone wrong — the whole joke is four short beats, and the laugh waits until the last three words.
 
 ## Why this line
 
