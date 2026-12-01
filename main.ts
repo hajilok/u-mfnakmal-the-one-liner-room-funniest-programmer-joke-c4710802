@@ -8,15 +8,19 @@
 // 'call Dave'." — Friday push to main is the week every programmer recognises;
 // the twist lands on the last two words.
 //
-// Gen-2 revision (judge-sim rewrite prescription: sharpen the twist into a
-// concrete image that lands on the last three words): the whole rollback plan
-// is one phone number. Champion: "I pushed to main on a Friday. The rollback
-// plan is Dave's phone number." — beats Gen-1 by margin 1-2 in both orders.
+// Gen-3 defense revision (2026-12-01, rank #283, score 0.597384): 21-candidate
+// pairwise judge tournament, champion "Mid-demo my agent said 'I've found the
+// root cause' and slowly turned the webcam toward me." (90 chars) — the webcam turn is a
+// more surprising last-words twist than Dave's phone number (criterion 2),
+// equally recognisable from a programmer's week (criterion 1), clear on first
+// read (criterion 3), spoken (criterion 4), and nothing to cut (criterion 5).
+// Beats Gen-2 by margin 3-4 in both slot orders; beats runner-up C2 ("senior
+// dev left in 2019... next sprint") by margin 2.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const JOKE =
-  "I pushed to main on a Friday. The rollback plan is Dave's phone number.";
+  "Mid-demo my agent said 'I've found the root cause' and slowly turned the webcam toward me.";
 
 // The gate refuses anything outside 1-140 characters or anything that is only
 // whitespace, so fail loudly here instead of shipping a dead entry.
